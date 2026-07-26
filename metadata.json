@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume & Portfolio Tailor",
+  "description": "Tailor your resume, cover letter, and portfolio to target job descriptions with AI, complete with ATS keyword matching and interview prep insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

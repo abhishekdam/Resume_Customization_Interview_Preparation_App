@@ -1,0 +1,6 @@
+.DS_Store
+.env.local
+.github/copilot-instructions.md
+.github/agents/full-stack-web-developer.agent.md
+dist
+node_modules
