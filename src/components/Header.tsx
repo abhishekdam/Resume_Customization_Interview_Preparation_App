@@ -21,7 +21,10 @@ export const Header: React.FC<HeaderProps> = ({ isRealAI, onSelectPreset, active
           <div>
             <div className="flex items-center gap-2">
               <h1 className="font-bold text-lg bg-clip-text text-transparent bg-gradient-to-r from-white to-zinc-400 tracking-tight">
-                ResumeTailor <span className="bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 to-emerald-300">& Portfolio AI</span>
+                ResumeTailor{" "}
+                <span className="bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 to-emerald-300">
+                  & Portfolio AI
+                </span>
               </h1>
               <span className="px-2 py-0.5 text-[10px] font-bold tracking-wider bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded">
                 AI PRO
@@ -39,13 +42,20 @@ export const Header: React.FC<HeaderProps> = ({ isRealAI, onSelectPreset, active
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900/60 border border-zinc-800 backdrop-blur-sm text-xs">
             {isRealAI === true ? (
               <>
-                <Cpu className="w-3.5 h-3.5 text-emerald-400 animate-spin" style={{ animationDuration: '6s' }} />
-                <span className="text-emerald-300 font-medium">Gemini AI Active</span>
+                <Cpu
+                  className="w-3.5 h-3.5 text-emerald-400 animate-spin"
+                  style={{ animationDuration: "6s" }}
+                />
+                <span className="text-emerald-300 font-medium">
+                  Gemini AI Active
+                </span>
               </>
             ) : isRealAI === false ? (
               <>
                 <Zap className="w-3.5 h-3.5 text-amber-400" />
-                <span className="text-amber-300 font-medium">Fast Simulation Engine</span>
+                <span className="text-amber-300 font-medium">
+                  Fast Simulation Engine
+                </span>
               </>
             ) : (
               <>
@@ -56,7 +66,7 @@ export const Header: React.FC<HeaderProps> = ({ isRealAI, onSelectPreset, active
           </div>
 
           {/* Quick Presets Pills */}
-          <div className="hidden md:flex items-center gap-1.5 bg-zinc-900/50 p-1 rounded-xl border border-zinc-800/80 backdrop-blur-sm">
+          {/* <div className="hidden md:flex items-center gap-1.5 bg-zinc-900/50 p-1 rounded-xl border border-zinc-800/80 backdrop-blur-sm">
             <span className="text-[11px] font-medium text-zinc-400 px-2">Samples:</span>
             <button
               onClick={() => onSelectPreset('fullstack-dev')}
@@ -88,7 +98,7 @@ export const Header: React.FC<HeaderProps> = ({ isRealAI, onSelectPreset, active
             >
               AI Engineer
             </button>
-          </div>
+          </div> */}
         </div>
       </div>
     </header>
