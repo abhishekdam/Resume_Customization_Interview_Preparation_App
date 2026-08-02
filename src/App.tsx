@@ -118,7 +118,9 @@ export default function App() {
           <div className="p-4 rounded-2xl bg-red-950/40 border border-red-500/30 text-red-200 flex items-start gap-3 shadow-lg backdrop-blur-md">
             <AlertCircle className="w-5 h-5 text-red-400 flex-shrink-0 mt-0.5" />
             <div className="flex-1 space-y-0.5">
-              <h4 className="text-sm font-bold text-red-300">Processing Issue</h4>
+              <h4 className="text-sm font-bold text-red-300">
+                Processing Issue
+              </h4>
               <p className="text-xs text-red-200/90">{error}</p>
             </div>
             <button
@@ -184,11 +186,14 @@ export default function App() {
         <div className="flex items-center gap-3">
           <span>AI Resume & Portfolio Tailor</span>
           <span className="text-zinc-700">|</span>
-          <span>Auto-ATS Keyword Match: <span className="text-emerald-400">Active</span></span>
+          <span>
+            Auto-ATS Keyword Match:{" "}
+            <span className="text-emerald-400">Active</span>
+          </span>
         </div>
         <div className="flex items-center gap-2">
           <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
-          <span>AI Model: Gemini 3.6 Flash Tailor PRO</span>
+          <span>Made By Abhishek Dam with ❤️ from Antigravity</span>
         </div>
       </footer>
     </div>
